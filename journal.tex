@@ -1,0 +1,201 @@
+\documentclass{article}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+
+% Gruvbox Light Soft Palette Definitions
+\definecolor{gbBgSoft}{HTML}{fbf1c7}   % bg0_h: Main page background (bright cream)
+\definecolor{gbBgOne}{HTML}{f2e5bc}    % bg0_s: Left sidebar background (warm parchment)
+\definecolor{gbBgTwo}{HTML}{d5c4a1}    % bg2:   Top sidebar accent bar & rules
+\definecolor{gbFgOne}{HTML}{3c3836}    % fg1:   Primary dark brown-charcoal text
+\definecolor{gbFgZero}{HTML}{282828}   % fg0:   Deep charcoal highlight (titles/subheadings)
+\definecolor{gbOrange}{HTML}{af3a03}   % faded_orange: Section headers & links
+\definecolor{gbYellow}{HTML}{b57614}   % faded_yellow: Sidebar headers
+
+\setdefaultlanguage{arabic}
+\setotherlanguage{english}
+
+\newfontfamily\arabicfont[Script=Arabic]{Amiri}
+
+\newcommand{\bayt}[2]{
+	#2 & • & #1
+}
+
+\renewcommand{\verse}[1]{
+	\textenglish{#1,}
+}
+
+\NewDocumentCommand{\sep}{s}{
+	\IfBooleanF{#1}{\\[1.0cm]}
+	\textcolor{gbOrange}{\rule{0.25\linewidth}{0.5pt}}
+	\\[1.0cm]
+}
+
+\renewcommand{\arraystretch}{1.8}
+
+\pagestyle{fancy}
+\fancyhf{} % Clear default header and footer
+\renewcommand{\headrulewidth}{0pt} % Remove top rule
+\renewcommand{\footrulewidth}{0pt} % Optional: remove footer rule
+\newcommand{\myfooter}{}
+\fancyfoot[C]{\small\color{gbFgOne}\myfooter}
+
+\newcommand{\definefooter}[4]{
+	\renewcommand{\myfooter}{
+		\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.22\textwidth} @{} >{\raggedleft\arraybackslash}p{0.22\textwidth} @{\hspace{0.5cm}} c @{\hspace{0.5cm}} @{} >{\raggedright\arraybackslash}p{0.22\textwidth} @{} >{\raggedleft\arraybackslash}p{0.22\textwidth} @{}}
+			#1 & #2 & - & #3 & #4 
+		\end{tabular}
+	}
+}
+
+\pagecolor{gbBgOne}
+\color{gbFgOne}
+
+\begin{document}
+	\definefooter{٢٠٢٦}{١}{1}{2026}
+	\begin{center}
+		{
+			\sep*
+			\begin{tabular}{@{} >{\raggedleft\arraybackslash}p{0.44\textwidth} @{\quad} c @{\quad} >{\raggedright\arraybackslash}p{0.44\textwidth} @{}}
+				\bayt{وعقل يقبـــــل الضيم مــــن جيف الجهــــــال}{فكم من عين ذل لا ترى عزا أينمـــــا وجهتها}\\
+				\bayt{وجعلت معارجــــــــها من شــــــديد المحـــــال}{فعـــــزا من لدنه شواهـــق الجبال قد عقدت}\\
+				\bayt{ولا وفقــــــها سيــــد وإن ادعــــــى الأسباب}{فلا ابتغاهــــا جاهـل وإن ادعاهــــا لقومـــــه}\\
+				\bayt{أدرك مناط العز عن سرٍ ومن شوق وإحسان}{وهذا بيـت أستودعـــــه عند ربـــــي لعلّـــــي}
+			\end{tabular}
+			\sep
+			\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.94\textwidth}}
+				\verse{For 10 years I have wanted to destroy you}\\
+				\verse{Yet suddenly, I have outgrown everything about you}\\
+				\verse{For kindness in a man, or the lack thereof}\\
+				\verse{Is a reminder for those upon whom resolve is bestowed}\\
+				\verse{A beautiful mercy within everyone}
+			\end{tabular}
+		}
+	\end{center}
+	
+	\newpage
+	\definefooter{يونيو ٢٠٢٦}{٢}{2}{2026 Jun}
+	\begin{center}
+		\sep*
+		{\Large\color{gbFgZero}\textenglish{On Modeling Awareness \& Perceived Maturity of Decisions}}\\[1cm]
+		
+		\renewcommand{\arraystretch}{1.8}
+		\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.94\textwidth}}
+			\textenglish{
+				When one to several parties are involved in a certain domain of interaction where each party can sample a decision from a given state-space, each decision made, either conditionally or in a mutually exclusive manner, influences both the outcome, objectively speaking, and how that outcome is perceived by each party, subjectively speaking.
+			}\\
+			\textenglish{
+				An \emph{objective paradigm} of an outcome is the least common denominator of evaluation shared by all the parties, anything above that can be considered an element of the party's \emph{subjective paradigm}, which can be used to characterize that party strictly within the confines of the domain of interaction.
+			}\\
+			\textenglish{
+				The best possible outcome for each party, interacting in a domain, only takes into account its own subjective paradigm; such outcome for each party is affected by:
+				\begin{itemize}
+					\item Independent occurrences of uncontrolled events
+					\item The non-conscious decisions made by each party involved
+					\item The conscious decisions that are based on a minimum amount self-awareness
+				\end{itemize}
+			}\\[-0.6cm]
+			\textenglish{
+				Self-awareness is the ability of each party to recognize:
+				\begin{itemize}
+					\item The objective paradigm shared
+					\item The subjective characteristics of each party involved including oneself
+				\end{itemize}
+			}\\[-0.6cm]
+			\textenglish{
+				The level of maturity of each party can be self-evaluated by the probability of each decision successfully participating in the best possible subjective outcome. However, such level can be evaluated by other parties only via the objective outcome.
+			}\\
+			\textenglish{
+				Successful participation probability of each decision in the best possible outcome for an entire domain of interaction can recursively be evaluated via an intermediate outcome resulting from decisions in a narrower domain window, and so on.
+			}
+		\end{tabular}
+	\end{center}
+	
+	\newpage
+	\definefooter{أكتوبر ٢٠٢٦}{٣}{3}{2026 Oct}
+	\begin{center}
+		{
+			\sep*
+			\renewcommand{\arraystretch}{1.8}
+			\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.94\textwidth}}
+				\verse{What golds can bring unto me, what I do not have within}\\
+				\verse{What ripens to feast my soul upon, that does lie untold}\\
+				\verse{Lovable asceticism, poetic contentment, dire fulfillment, a promise therein}\\
+				\verse{The king of the world owns nothing, if he has no peace within}
+			\end{tabular}
+		}
+	\end{center}
+	
+	\newpage
+	\definefooter{نوفمبر ٢٠٢٦}{٤}{4}{2026 Nov}
+	\begin{center}
+	{
+		\sep*
+		\renewcommand{\arraystretch}{1.8}
+		\begin{tabular}{@{} >{\raggedleft\arraybackslash}p{0.44\textwidth} @{\quad} c @{\quad} >{\raggedright\arraybackslash}p{0.44\textwidth} @{}}
+			\bayt{ومن ود الحـق فيـــهن فحســـبه ذو الفضـــل}{من افتتـــــن بنفســــــه فحســــــبه ذرائـــــعها}\\
+			\bayt{أكنـــاف ربــــــــــك وعظيــــــم رحــــــمته}{فاحذر من نعمة قد خبزت لعانا لا تجد فيها}\\
+			\bayt{وقد أوجز في قانــــــون هـــــا أنت تاركـــــــه}{أفزعـــمت أن قوام العقـــد سيـــف قوامهـــا}\\
+			\bayt{وفي فيء اللــــــــــــــــــــــــــــــعان أنت وارده}{فكــم من قاضيين في النــار أنت حاكمهمــا}\\
+			\bayt{وقد زعـــــــــــــــــــــمت مخافتــــــــــــــــــــــه}{أأنت حجيجـــــــــــــــــــــه فيــــــــــــــــــــــهم}\\
+			\bayt{إذ كنت ثالثــــــــــــــــــــــــــــــــــــــــــــــــهم}{أم أنت حُمِّــــــــلت أوزارهــــــــم يومهـــــــــا}
+		\end{tabular}
+		\sep
+		\begin{tabular}{@{} >{\raggedleft\arraybackslash}p{0.44\textwidth} @{\quad} c @{\quad} >{\raggedright\arraybackslash}p{0.44\textwidth} @{}}
+			\bayt{ارتضــــــته عيـــــــن المكر في ســـــــنن اللئاما}{والنفس تبــغي فيــئا عن صغــار وفي جــزع}\\
+			\bayt{ارتضـــــــته عيــــــن الروح يســــــــرا وإجمالا}{ومطمـــئن فيء النفس ســكنى الهوى كنفٌ}\\
+			\bayt{ســــــــالكا درب الدجى عـــــــــــــودا وريبة}{فمــن قبــل رأيتني جميــــل الحلة قائم الطلعـة}\\
+			\bayt{هو خيـــــر من الدنيـا عوضــــا وأتم إشراقــــا}{واليـــــــوم أرى مطمــــــئن كنف ربــــــــي}
+		\end{tabular}
+		\sep
+		\begin{tabular}{@{} >{\raggedleft\arraybackslash}p{0.44\textwidth} @{\quad} c @{\quad} >{\raggedright\arraybackslash}p{0.44\textwidth} @{}}
+			\bayt{إذ يواليــــــــــــــــــــــــــــــه مَلِكٌ فمهيب الركن}{كــامــــــل الأوداج نــــــاقـــــــص المــــــروءة}\\
+			\bayt{وقد ذل لدنيـــــــــــــــاه إذ ذاد بغيـــــــــــــــره}{أحمـــــــــــق اللســـــــــــان زاعــــــــــــــم الذود}\\
+			\bayt{وقد تَعِــسَ من ضــاقت سبله فعُضِّدَ بجاهـــل}{فقـــــد ظلـــــم من جـــــاد تَعِسَـــــــا بجهـــــالة}\\
+			\bayt{أؤخلف إمـــــارته إذ طلبها فَوُكِــــــل نفســــــه}{فما بال التَعِس إذ يرجــــو الأســــباب خائبـــــا}\\
+			\bayt{أمِّن حصن يعتليــــــــــه مَنَعَا فالله موهـــــــــنه}{أمِّن فرج يبتغيـــــــــــه قربا فالله واصـــــــــــده}\\
+			\bayt{لنعلم أنه لأَغْيَــــــــر من أن يصلح عمل المفسد}{فتعالى الله إذ حرم الظلم على نفسه وقد ملكـنا}\\
+		\end{tabular}
+	}
+	\end{center}
+	
+	\newpage
+	\definefooter{نوفمبر ٢٠٢٦}{٥}{5}{2026 Nov}
+	\begin{center}
+		\sep*
+		{\Large\color{gbFgZero}\textenglish{On Modeling Highly Subjective Conflicts}}\\[1cm]
+		
+		\renewcommand{\arraystretch}{1.8}
+		\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.94\textwidth}}
+			\textenglish{
+				In domains of interaction that are characterized by highly subjective outcomes (e.g. crude humor, fights, etc.), the subject parties can either knowingly or unknowingly be participating in them.
+			}\\
+			\textenglish{
+				Additionally, such domains of interaction are characterized by having each party's states of awareness to the action of participating, in either the domain of interaction itself, or that of its consequences, which already includes how subjectively acceptable a level of consequence might be, being mutually disjoint.
+			}\\
+			\textenglish{
+				A recursive consequential process, in that regard, dictates that the party which results in a higher average of instance ratios, where the level of anger restraint in an instance (i.e. turn) is divided by the impact of its respective consequence taken (i.e. The level of anger restraint does not necessarily have to correlate with the impact of the consequence taken during a specific turn), emerges victorious.
+			}\\
+			\textenglish{
+				Such criterion is a party-specific one that is computed as a harmonic mean that is weighted by the latencies taken for reciprocating consequences during turns; moreover, such latencies are affected by the levels of anger restraint being exercised.
+			}
+		\end{tabular}
+	\end{center}
+	
+	\newpage
+	\definefooter{ديسمبر ٢٠٢٦}{٦}{6}{2026 Dec}
+	\begin{center}
+	{
+		\sep*
+		\renewcommand{\arraystretch}{1.8}
+		\begin{tabular}{@{} >{\raggedleft\arraybackslash}p{0.44\textwidth} @{\quad} c @{\quad} >{\raggedright\arraybackslash}p{0.44\textwidth} @{}}
+			\bayt{النفس صغـــــــــــــــار قد جعله الله بيد العباد}{يســـــألون في أســـباب الدنيــا نهما وكأن زمـام}\\
+			\bayt{أو كأن انشــــراح الصدر متاع كل مختـــــــال}{أو كأنهم يؤتونـــه على علـــــــــــم عـــــــــــندهم}\\
+			\bayt{ومقـــــــــام العقـــل في مستدرك الأســـــباب}{وقد علمت الله يقيمهم مقـــام النعمــة والرضـــا}\\
+			\bayt{ومقـــــــــام الهمة واليقيــــن فعُبّادا بإحســــان}{ومقـــــــام الســـــعي من أمــــــنٍ وفي شــــــوق}
+		\end{tabular}
+	}
+	\end{center}
+\end{document}
