@@ -1,4 +1,15 @@
-\documentclass{article}
+\documentclass[11pt, oneside]{article}
+\usepackage[
+	paperwidth=189mm,
+	paperheight=246mm,
+	top=30mm,      % extra allowance for top binding/flip
+	bottom=20mm,
+	left=20mm,
+	right=20mm
+]{geometry}
+
+\renewcommand{\arraystretch}{1.8}
+
 \usepackage{fontspec}
 \usepackage{polyglossia}
 \usepackage{array}
@@ -28,12 +39,10 @@
 }
 
 \NewDocumentCommand{\sep}{s}{
-	\IfBooleanF{#1}{\\[1.0cm]}
+	\IfBooleanF{#1}{\\[1cm]}
 	\textcolor{gbOrange}{\rule{0.25\linewidth}{0.5pt}}
-	\\[1.0cm]
+	\\[1cm]
 }
-
-\renewcommand{\arraystretch}{1.8}
 
 \pagestyle{fancy}
 \fancyhf{} % Clear default header and footer
@@ -81,7 +90,6 @@
 		\sep*
 		{\Large\color{gbFgZero}\textenglish{On Modeling Awareness \& Perceived Maturity of Decisions}}\\[1cm]
 		
-		\renewcommand{\arraystretch}{1.8}
 		\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.94\textwidth}}
 			\textenglish{
 				When one to several parties are involved in a certain domain of interaction where each party can sample a decision from a given state-space, each decision made, either conditionally or in a mutually exclusive manner, influences both the outcome, objectively speaking, and how that outcome is perceived by each party, subjectively speaking.
@@ -118,7 +126,6 @@
 	\begin{center}
 		{
 			\sep*
-			\renewcommand{\arraystretch}{1.8}
 			\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.94\textwidth}}
 				\verse{What golds can bring unto me, what I do not have within}\\
 				\verse{What ripens to feast my soul upon, that does lie untold}\\
@@ -133,7 +140,6 @@
 	\begin{center}
 	{
 		\sep*
-		\renewcommand{\arraystretch}{1.8}
 		\begin{tabular}{@{} >{\raggedleft\arraybackslash}p{0.44\textwidth} @{\quad} c @{\quad} >{\raggedright\arraybackslash}p{0.44\textwidth} @{}}
 			\bayt{ومن ود الحـق فيـــهن فحســـبه ذو الفضـــل}{من افتتـــــن بنفســــــه فحســــــبه ذرائـــــعها}\\
 			\bayt{أكنـــاف ربــــــــــك وعظيــــــم رحــــــمته}{فاحذر من نعمة قد خبزت لعانا لا تجد فيها}\\
@@ -167,7 +173,6 @@
 		\sep*
 		{\Large\color{gbFgZero}\textenglish{On Modeling Highly Subjective Conflicts}}\\[1cm]
 		
-		\renewcommand{\arraystretch}{1.8}
 		\begin{tabular}{@{} >{\raggedright\arraybackslash}p{0.94\textwidth}}
 			\textenglish{
 				In domains of interaction that are characterized by highly subjective outcomes (e.g. crude humor, fights, etc.), the subject parties can either knowingly or unknowingly be participating in them.
@@ -176,10 +181,7 @@
 				Additionally, such domains of interaction are characterized by having each party's states of awareness to the action of participating, in either the domain of interaction itself, or that of its consequences, which already includes how subjectively acceptable a level of consequence might be, being mutually disjoint.
 			}\\
 			\textenglish{
-				A recursive consequential process, in that regard, dictates that the party which results in a higher average of instance ratios, where the level of anger restraint in an instance (i.e. turn) is divided by the impact of its respective consequence taken (i.e. The level of anger restraint does not necessarily have to correlate with the impact of the consequence taken during a specific turn), emerges victorious.
-			}\\
-			\textenglish{
-				Such criterion is a party-specific one that is computed as a harmonic mean that is weighted by the latencies taken for reciprocating consequences during turns; moreover, such latencies are affected by the levels of anger restraint being exercised.
+				A recursive consequential process, in that regard, dictates that the party which results in a higher anger-weighted average of impact scores emerges victorious; where the level of anger restraint in an instance (i.e. turn) is the weight for the respective consequential impact delivered during that turn. This way, a turn with a high level of anger-restraint and an impact-less consequence can be heavily penalized as a moment of situational misjudgement, or worse (i.e. fear). It is also necessary to note that no-action taken within the correct premise can be considered an impactful consequence.
 			}
 		\end{tabular}
 	\end{center}
@@ -189,9 +191,8 @@
 	\begin{center}
 	{
 		\sep*
-		\renewcommand{\arraystretch}{1.8}
 		\begin{tabular}{@{} >{\raggedleft\arraybackslash}p{0.44\textwidth} @{\quad} c @{\quad} >{\raggedright\arraybackslash}p{0.44\textwidth} @{}}
-			\bayt{النفس صغـــــــــــــــار قد جعله الله بيد العباد}{يســـــألون في أســـباب الدنيــا نهما وكأن زمـام}\\
+			\bayt{النفس صغـــــــــــــــار قد جعله الله بيد العباد}{يســـــألون في أســـباب الدنيـا نهما وكأنما زمـام}\\
 			\bayt{أو كأن انشــــراح الصدر متاع كل مختـــــــال}{أو كأنهم يؤتونـــه على علـــــــــــم عـــــــــــندهم}\\
 			\bayt{ومقـــــــــام العقـــل في مستدرك الأســـــباب}{وقد علمت الله يقيمهم مقـــام النعمــة والرضـــا}\\
 			\bayt{ومقـــــــــام الهمة واليقيــــن فعُبّادا بإحســــان}{ومقـــــــام الســـــعي من أمــــــنٍ وفي شــــــوق}
